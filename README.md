@@ -21,7 +21,7 @@ Discover movies through a premium violet interface, explore curated collections,
 
 ## 🖼️ Application Preview
 
-![SineStream Application Preview](sinestream-preview.png)
+![SineStream Application Preview](sinestream-menu.png)
 
 ## 🛠️ Built With
 
