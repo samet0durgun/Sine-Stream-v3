@@ -36,8 +36,7 @@ Discover movies through a premium violet interface, explore curated collections,
 Install [Node.js](https://nodejs.org/) first.
 
 ```bash
-npm install
-npm run dev
+Extract the file and launch the exe; have fun.
 ```
 
 ## 📜 License
